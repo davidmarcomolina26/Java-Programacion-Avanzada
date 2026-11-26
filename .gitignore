@@ -1,0 +1,15 @@
+# Maven
+target/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# Java
+*.class
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
